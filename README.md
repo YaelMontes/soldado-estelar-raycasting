@@ -12,3 +12,18 @@ Como estudiante de Ingeniería Mecatrónica, desarrollé **Soldado Estelar** (`3
 1. Clona el repositorio:
    ```bash
    git clone [https://github.com/YaelMontes/soldado-estelar-raycasting.git](https://github.com/YaelMontes/soldado-estelar-raycasting.git)
+   Instala pygame y ejecuta el juego:
+   pip install pygame
+python 3D.py
+Controles
+W / S o Flechas Arriba / Abajo: avanzar / retroceder.
+
+A / D: moverse lateralmente.
+
+Ratón o Flechas Izquierda / Derecha: girar cámara.
+
+Clic izquierdo o ESPACIO: disparar.
+
+M: mostrar u ocultar minimapa.
+
+ESC: pausar.
